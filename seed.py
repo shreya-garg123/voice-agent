@@ -1,7 +1,7 @@
 from pathlib import Path
 
 from data import TECHNICIANS, TOMORROW, VISITS, WAITING_LIST
-from db import log, mongo, pg
+from db import mongo, pg
 
 with pg() as conn:
     conn.execute(Path("schema.sql").read_text())
@@ -32,11 +32,9 @@ with pg() as conn:
            JOIN customers c ON c.id = s.customer_id
            WHERE s.visit_date = %s AND s.status <> 'cancelled'
            ORDER BY t.name, s.slot""", (TOMORROW,)).fetchall()
-    for row in rows:
-        print(row)
     print("Full slot booking returns:",
           book_slot_result if False else None) if False else None
 
-# Sample Mongo document and the required query
+# Clear old MongoDB data
 for name in ("transcripts", "extractions", "decision_logs"):
     mongo[name].drop()
