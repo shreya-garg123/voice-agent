@@ -1,0 +1,23 @@
+=== SQL: tomorrow's schedule by technician ===
+('Imran', '10-12', 'Neha', 'needs_review', 'No answer after retry; visit kept')
+('Imran', '12-14', 'Karan', 'needs_review', 'URGENT: possible fire or electrical risk')
+('Imran', '14-16', 'Pooja', 'needs_review', 'Customer asked not to be called; check the visit without calling')
+('Imran', '16-18', 'Isha', 'tentative', 'Waiting list priority 4 filled freed 16-18 slot')
+('Ravi', '10-12', 'Amit', 'needs_review', 'Invalid key entered 3 times')
+('Ravi', '12-14', 'Farah', 'tentative', 'Waiting list priority 2 filled freed 12-14 slot')
+('Ravi', '14-16', 'Gaurav', 'tentative', 'Waiting list priority 3 filled freed 14-16 slot')
+('Ravi', '16-18', 'Arjun', 'confirmed', 'Details complete, booked in 4-6')
+('Suresh', '10-12', 'Deepak', 'tentative', 'Waiting list priority 1 filled freed 10-12 slot')
+('Suresh', '12-14', 'Sana', 'needs_review', 'Unanswered question: How much will the repair cost?')
+('Suresh', '14-16', 'Priya', 'confirmed', 'Details complete, booked in 2-4')
+('Suresh', '16-18', 'Vikas', 'confirmed', 'Details complete, booked in 4-6')
+
+=== MongoDB: one saved document ===
+{'customer_id': 4, 'data': {'intent': 'proceed', 'problem': 'Microwave is not heating', 'landmark': 'Near metro gate 2', 'preferred_slot': '14-16', 'slot_unclear': True, 'urgent': False, 'customer_question': None}, 'created_at': datetime.datetime(2026, 12, 28, 12, 29, 54, 39000)}
+
+=== MongoDB: cases sent to a human ===
+{'customer_id': 1, 'decision': 'human', 'reason': 'Invalid key entered 3 times'}
+{'customer_id': 2, 'decision': 'human', 'reason': 'No answer after retry; visit kept'}
+{'customer_id': 5, 'decision': 'human', 'reason': 'URGENT: possible fire or electrical risk'}
+{'customer_id': 6, 'decision': 'human', 'reason': 'Unanswered question: How much will the repair cost?'}
+{'customer_id': 8, 'decision': 'human', 'reason': 'Customer asked not to be called; check the visit without calling'}

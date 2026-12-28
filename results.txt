@@ -1,0 +1,109 @@
+
+--- Case 1: presses 7 (customer 1) ---
+AGENT: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+CUSTOMER: 7
+AGENT: That is not a valid option.
+AGENT: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+CUSTOMER: 7
+AGENT: That is not a valid option.
+AGENT: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+CUSTOMER: 7
+AGENT: That is not a valid option.
+AGENT: Our team member will contact you.
+
+--- Case 2: no answer (customer 2) ---
+AGENT: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+CUSTOMER: (no answer)
+AGENT: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+CUSTOMER: (no answer)
+AGENT: Our team member will contact you.
+
+--- Case 3: not home (customer 3) ---
+AGENT: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+CUSTOMER: 1
+AGENT: Thank you, your visit is confirmed.
+AGENT: What problem are you facing with the appliance?
+CUSTOMER: Actually, I will not be home
+AGENT: No problem. Do you want to reschedule or cancel?
+CUSTOMER: cancel
+AGENT: Your visit has been cancelled.
+
+--- Case 4: after lunch (customer 4) ---
+AGENT: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+CUSTOMER: 3
+AGENT: Sure, let's find a new time.
+AGENT: What problem are you facing with the appliance?
+CUSTOMER: Microwave is not heating
+AGENT: Please tell a landmark near your address.
+CUSTOMER: Near metro gate 2
+AGENT: Which time slot do you prefer: 10-12, 12-2, 2-4 or 4-6?
+CUSTOMER: Come sometime after lunch, maybe
+AGENT: Should I note the 2-4 slot? Yes or no.
+CUSTOMER: yes
+AGENT: Your visit is booked for 2-4.
+
+--- Case 5: slot full (customer 7) ---
+AGENT: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+CUSTOMER: 3
+AGENT: Sure, let's find a new time.
+AGENT: What problem are you facing with the appliance?
+CUSTOMER: Fridge is not cooling
+AGENT: Please tell a landmark near your address.
+CUSTOMER: Near City Park
+AGENT: Which time slot do you prefer: 10-12, 12-2, 2-4 or 4-6?
+CUSTOMER: 10 to 12
+AGENT: Sorry, 10-12 is full. Free slots: 4-6
+CUSTOMER: 4 to 6
+AGENT: Your visit is booked for 4-6.
+
+--- Case 6: burning smell (customer 5) ---
+AGENT: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+CUSTOMER: 1
+AGENT: Thank you, your visit is confirmed.
+AGENT: What problem are you facing with the appliance?
+CUSTOMER: There is a burning smell from the AC
+AGENT: Please stop using the appliance. Switch it off only if it is safe.
+AGENT: Our team member will contact you.
+
+--- Case 7: unknown cost (customer 6) ---
+AGENT: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+CUSTOMER: 1
+AGENT: Thank you, your visit is confirmed.
+AGENT: What problem are you facing with the appliance?
+CUSTOMER: Geyser not heating. How much will the repair cost?
+AGENT: Please tell a landmark near your address.
+CUSTOMER: Near park
+AGENT: Which time slot do you prefer: 10-12, 12-2, 2-4 or 4-6?
+CUSTOMER: 12 to 2
+AGENT: I don't have that information.
+AGENT: Our team member will contact you.
+
+--- Case 8: do not call (customer 8) ---
+AGENT: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+CUSTOMER: 1
+AGENT: Thank you, your visit is confirmed.
+AGENT: What problem are you facing with the appliance?
+CUSTOMER: Do not call me again
+AGENT: Understood, we will not call you again.
+AGENT: Our team member will contact you.
+
+--- Other: FAQ answered (customer 9) ---
+AGENT: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+CUSTOMER: 1
+AGENT: Thank you, your visit is confirmed.
+AGENT: What problem are you facing with the appliance?
+CUSTOMER: Washing machine not spinning. Is there a warranty on repairs?
+AGENT: Please tell a landmark near your address.
+CUSTOMER: Near school
+AGENT: Which time slot do you prefer: 10-12, 12-2, 2-4 or 4-6?
+CUSTOMER: 4 to 6
+AGENT: Repairs carry a 30 day service warranty.
+AGENT: Your visit is booked for 4-6.
+
+--- Other: cancels (customer 10) ---
+AGENT: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+CUSTOMER: 2
+AGENT: Your visit has been cancelled.
+
+--- Repeat call to Case 8 customer (customer 8) ---
+SKIPPED: customer asked not to be called
